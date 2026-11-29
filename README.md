@@ -6,23 +6,9 @@ Site estático de uma página (HTML + CSS + JS, sem build). Ficheiros:
 - `og.jpg`: imagem de pré-visualização quando o link é partilhado
 - `vercel.json`: configuração da Vercel
 
-## 1. Tornar o Notion público (antes de publicar)
+## 1. Notion
 
-1. No Notion, abre a página **Career Portfolio** → **Share** → **Publish** → **Publish to web**.
-2. As subpáginas (LUGGit, Siemens, etc.) ficam públicas automaticamente.
-3. Copia o link `...notion.site/...` de cada página e cola-os no topo do `<script>` em `index.html`, no objeto `LINKS`:
-
-```js
-const LINKS={
-  cv:"https://drive.google.com/file/d/13EbSVa8EOM21NI8witerwqTQB7NJxIqS/view",
-  linkedin:"https://www.linkedin.com/in/joaosmateus01/",
-  notion:"https://<o-teu>.notion.site/Career-Portfolio-...",
-  luggit:"https://<o-teu>.notion.site/LUGGit-...",
-  siemens:"https://<o-teu>.notion.site/Siemens-..."
-};
-```
-
-(Os links `notion.so/<id>` que lá estão também funcionam quando a página estiver publicada, mas os `notion.site` ficam mais bonitos.)
+O Career Portfolio já está publicado em `scarlet-brand-ce2.notion.site`. Os links estão no topo do `<script>` em `index.html`, no objeto `LINKS`.
 
 ## 2. Publicar na Vercel
 
@@ -49,6 +35,16 @@ Na Vercel: Project → Settings → Domains. Podes usar o `*.vercel.app` gratuit
 ## Editar conteúdo
 
 Os textos estão em listas no fim do `index.html`: `LV` (níveis e painel de partidas), `CF` (case files), `INV` (skills), `LG` (línguas), `AC` (achievements) e `STAMPS` (carimbos do passaporte). Basta editar o texto no GitHub: a Vercel publica sozinha.
+
+## Línguas (EN · PT · ES)
+
+- Inglês por defeito. O botão de língua fica no topo (ou tecla `L`), e a escolha fica guardada.
+- Links diretos: `?lang=pt` e `?lang=es`.
+- As traduções estão no objeto `I18N` do `<script>`, com a frase em inglês como chave. Se mudares um texto em inglês, muda também a chave em `I18N.pt` e `I18N.es`; se não, essa frase aparece em inglês nas outras línguas.
+
+## Contacto
+
+"Start a project" e "Email me" abrem uma janela com Gmail, Outlook, app de email, copiar endereço e LinkedIn. Assim funciona mesmo para quem não tem uma app de email configurada.
 
 ## Extras
 
