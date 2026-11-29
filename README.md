@@ -3,7 +3,6 @@
 Site estático de uma página (HTML + CSS + JS, sem build). Ficheiros:
 
 - `index.html`: o site todo
-- `me.jpg`: foto
 - `og.jpg`: imagem de pré-visualização quando o link é partilhado
 - `vercel.json`: configuração da Vercel
 
@@ -15,6 +14,7 @@ Site estático de uma página (HTML + CSS + JS, sem build). Ficheiros:
 
 ```js
 const LINKS={
+  cv:"https://drive.google.com/file/d/13EbSVa8EOM21NI8witerwqTQB7NJxIqS/view",
   linkedin:"https://www.linkedin.com/in/joaosmateus01/",
   notion:"https://<o-teu>.notion.site/Career-Portfolio-...",
   luggit:"https://<o-teu>.notion.site/LUGGit-...",
@@ -48,4 +48,11 @@ Na Vercel: Project → Settings → Domains. Podes usar o `*.vercel.app` gratuit
 
 ## Editar conteúdo
 
-Os textos dos projetos, do percurso, das skills e da secção "Beyond the job" estão em listas no fim do `index.html` (`CO`, `N`, `S`, `L`, `C`). Basta editar o texto e voltar a publicar.
+Os textos estão em listas no fim do `index.html`: `LV` (níveis e painel de partidas), `CF` (case files), `INV` (skills), `LG` (línguas), `AC` (achievements) e `STAMPS` (carimbos do passaporte). Basta editar o texto no GitHub: a Vercel publica sozinha.
+
+## Extras
+
+- Modo claro e escuro (botão no topo ou tecla `T`), que lembra a escolha.
+- Pesquisa rápida com `/` ou `Ctrl/⌘ + K`.
+- Dois mini-jogos: *Dispatch rush* (teclas 1, 2, 3) e *Kaizen race*.
+- Passaporte com 8 carimbos que o visitante ganha ao explorar o site.
