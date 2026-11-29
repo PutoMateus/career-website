@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>João Mateus</title>
+<meta name="description" content="João Mateus: industrial engineer and operations builder. Lean, automation and AI, from a Siemens Gamesa wind-blade factory to LUGGit's luggage logistics across Europe.">
+<meta property="og:title" content="João Mateus · Operations & Process Improvement">
+<meta property="og:description" content="Lean, automation and AI, from a wind-blade factory floor to a luggage-logistics startup across Europe.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g'%3E%3Cstop offset='0' stop-color='%23F2542D'/%3E%3Cstop offset='1' stop-color='%23E6336B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='white'%3EJM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  personal site, confident and warm, the same night look as his Notion portfolio
+   IDEA   a career route map: each stop is a place where a manual process became a system
+   PICTURE his portrait large on black, a route of five stops, before/after bars for real results
+   COLOUR near-black ground, LUGGit orange to pink for him, Siemens teal for the factory chapter
+   TYPE   Inter Tight 700-800 display + Inter text
+   LAYOUT laptop: text left, portrait right bleeding to the edge; phone: portrait, name, buttons */
+:root{color-scheme:dark;--bg:#0B0B0C;--bg2:#121214;--card:#17171A;--line:#2A2A2F;--ink:#F4F4F5;--soft:#C9C9CF;--mute:#9A9AA3;--o:#F2542D;--p:#E6336B;--t:#00B3B0;--grad:linear-gradient(90deg,#F2542D,#E6336B)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Inter Tight",Inter,Arial,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);text-wrap:balance}
+h3{font-size:20px;line-height:1.2}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(48px,7vw,96px)}
+.band+.band{border-top:1px solid var(--line)}
+.lead{color:var(--soft);max-width:62ch;margin:14px 0 0;font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .2s,border-color .2s,background .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px);border-color:#55555c}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--o);outline-offset:3px}
+.btn.pri{background:var(--grad);border-color:transparent;color:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(11,11,12,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.logo{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:19px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--grad);display:grid;place-items:center;font-style:normal;font-size:13px}
+.menu{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.menu a{text-decoration:none;color:var(--soft)}
+.menu a:hover{color:var(--ink)}
+.navcta{display:flex;gap:8px}
+.navcta .btn{min-height:40px;padding:0 14px;font-size:14px}
+@media(max-width:860px){.menu{display:none}.navcta{margin-left:auto}}
+@media(max-width:420px){.navcta .btn span{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:end;min-height:min(78svh,700px)}
+.htxt{padding-block:56px 64px;position:relative;z-index:2}
+.hi{color:var(--mute);font-weight:600}
+.hero h1{font-size:clamp(48px,7.4vw,96px);font-weight:800;margin:8px 0 14px;letter-spacing:-.035em}
+.hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-family:"Inter Tight",sans-serif;font-size:clamp(20px,2.4vw,26px);font-weight:700;color:var(--t);min-height:1.4em}
+.cur{display:inline-block;width:2px;height:.95em;background:var(--ink);margin-left:3px;vertical-align:-2px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--soft);background:var(--bg2)}
+.photo{position:relative;align-self:stretch;display:flex;align-items:flex-end;justify-content:center}
+.photo img{position:relative;z-index:1;width:100%;height:auto;max-width:560px;--m:radial-gradient(ellipse 62% 72% at 50% 56%,#000 64%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 7%,#000 82%,transparent 100%);mask-image:var(--m);-webkit-mask-image:var(--m);mask-composite:intersect;-webkit-mask-composite:source-in}
+.glow{position:absolute;left:50%;top:44%;width:min(520px,90%);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(242,84,45,.42),rgba(230,51,107,.16) 45%,rgba(0,179,176,.08) 62%,transparent 72%);filter:blur(6px);z-index:2;mix-blend-mode:screen;opacity:.75;pointer-events:none}
+.ring{position:absolute;left:50%;top:44%;width:min(470px,82%);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px dashed rgba(255,255,255,.14);z-index:2;pointer-events:none;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;min-height:0}.photo{order:-1;height:auto;margin-top:12px}.photo img{max-width:340px}.htxt{padding-block:8px 44px}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);background:var(--bg2)}
+.st{padding:22px max(2vw,16px);border-left:1px solid var(--line)}
+.st:first-child{border-left:0}
+.st b{font-family:"Inter Tight",sans-serif;font-size:clamp(30px,3.6vw,44px);font-weight:800;display:block;line-height:1;white-space:nowrap}
+.st small{color:var(--mute);font-size:14px;display:block;margin-top:8px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.st:nth-child(3){border-left:0}.st:nth-child(n+3){border-top:1px solid var(--line)}}
+/* work */
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--soft);font:600 15px Inter,sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--ink);color:#0B0B0C;border-color:var(--ink)}
+.case{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);margin-top:28px}
+@media(max-width:860px){.case{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,2.6vw,30px)}
+.panel .co{display:flex;align-items:center;gap:12px}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+.panel .co small{color:var(--mute);font-size:14px}
+.panel h3{font-size:26px;margin:14px 0 8px}
+.panel p{color:var(--soft);margin:0 0 18px}
+.ba{display:grid;gap:16px;margin:8px 0 22px}
+.ba .r small{display:flex;justify-content:space-between;gap:10px;color:var(--soft);font-size:14px;margin-bottom:6px}
+.ba .r small b{color:var(--ink);white-space:nowrap}
+.trk{position:relative;height:14px;border-radius:7px;background:#232328;overflow:hidden}
+.trk i,.trk u{position:absolute;left:0;top:0;bottom:0;border-radius:7px;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.trk i{background:#3a3a41}
+.trk u{background:var(--c,var(--o))}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.pj{text-align:left;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px 18px;color:var(--ink);font:inherit;cursor:pointer;transition:border-color .2s,transform .2s;min-height:116px;display:flex;flex-direction:column;gap:6px}
+.pj:hover{border-color:var(--c,var(--o));transform:translateY(-2px)}
+.pj b{font-family:"Inter Tight",sans-serif;font-size:17px;line-height:1.25}
+.pj span{color:var(--mute);font-size:14px;line-height:1.45}
+.pj em{font-style:normal;font-weight:700;color:var(--c,var(--o));font-size:14px;margin-top:auto}
+.more{margin-top:6px;display:inline-flex}
+/* modal */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.66);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.ov.on{display:flex}
+.md{background:var(--card);border:1px solid var(--line);border-radius:20px;max-width:620px;width:100%;max-height:86svh;overflow:auto;padding:26px 26px 22px;position:relative}
+.md h3{font-size:26px;margin:8px 0 12px;padding-right:44px}
+.md ul{padding-left:20px;color:var(--soft);margin:0 0 18px}
+.md li{margin-bottom:8px}
+.md .x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:22px;cursor:pointer}
+.md .tag{font-size:14px;font-weight:600}
+/* path */
+.route{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:36px}
+.route::before{content:"";position:absolute;left:22px;right:12%;top:21px;height:2px;background:repeating-linear-gradient(90deg,#3a3a41 0 8px,transparent 8px 14px)}
+.stop{display:block;align-self:start;background:none;border:0;color:var(--ink);text-align:left;cursor:pointer;font:inherit;padding:0;position:relative}
+.stop .pin{width:44px;height:44px;border-radius:50%;background:var(--bg);border:2px solid #3a3a41;display:grid;place-items:center;font:700 13px "Inter Tight",sans-serif;color:var(--mute);transition:all .25s}
+.stop[aria-selected=true] .pin{border-color:transparent;background:var(--grad);color:#fff;box-shadow:0 0 0 6px rgba(242,84,45,.16)}
+.stop small{display:block;color:var(--mute);font-size:13px;margin-top:12px;white-space:nowrap}
+.stop b{display:block;font-family:"Inter Tight",sans-serif;font-size:17px;line-height:1.2;margin-top:2px}
+.stop i{display:block;font-style:normal;color:var(--soft);font-size:14px;line-height:1.35;margin-top:4px}
+.det{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 26px}
+.det p{margin:0;color:var(--soft);font-size:17px}
+.det p b{color:var(--ink)}
+.det .ctl{display:flex;gap:8px}
+.det .ctl button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:20px;cursor:pointer}
+@media(max-width:760px){.route{grid-template-columns:1fr;gap:6px}.route::before{left:21px;right:auto;top:22px;bottom:22px;width:2px;height:auto;background:repeating-linear-gradient(180deg,#3a3a41 0 8px,transparent 8px 14px)}.stop{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;padding:6px 0}.stop small{margin-top:0;grid-column:2}.stop .pin{grid-row:1/4}.stop b,.stop i{grid-column:2}.det{grid-template-columns:1fr}}
+/* skills */
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(20px,3vw,40px);margin-top:32px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;min-height:120px;align-content:flex-start}
+.chip{border:1px solid var(--line);background:var(--bg2);border-radius:10px;padding:7px 12px;font-size:15px;animation:pop .35s both}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+.where{color:var(--mute);font-size:14px;margin-top:16px}
+.lang{margin-bottom:18px}
+.lang div:first-child{display:flex;justify-content:space-between;gap:10px;font-weight:600}
+.lang div:first-child span{color:var(--mute);font-weight:500;font-size:14px;text-align:right}
+.lang .trk{height:8px;margin-top:8px}
+/* beyond */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px}
+@media(max-width:860px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
+.cd{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.cd .k{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:30px;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cd small{color:var(--mute);font-size:13px}
+.cd b{font-family:"Inter Tight",sans-serif;font-size:18px;line-height:1.25}
+.cd p{margin:0;color:var(--soft);font-size:15px}
+/* closing */
+.close{background:radial-gradient(120% 140% at 85% 0%,rgba(242,84,45,.28),transparent 55%),radial-gradient(90% 120% at 0% 100%,rgba(0,179,176,.14),transparent 60%),var(--bg2)}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+@media(max-width:860px){.close .wrap{grid-template-columns:1fr}}
+.links{display:grid;gap:10px}
+.lk{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px;border-radius:16px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .2s,transform .2s}
+.lk:hover{border-color:var(--o);transform:translateX(3px)}
+.lk b{font-family:"Inter Tight",sans-serif;font-size:18px;display:block}
+.lk span{color:var(--mute);font-size:14px}
+.lk .ar{font-size:22px;color:var(--o)}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><i>JM</i>João Mateus</a>
+  <div class="menu"><a href="#work">Work</a><a href="#path">Path</a><a href="#skills">Skills</a><a href="#beyond">Beyond work</a></div>
+  <div class="navcta">
+    <a class="btn" data-link="linkedin" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg><span>LinkedIn</span></a>
+    <a class="btn pri" data-link="notion" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M9 8v8M9 8l6 8M15 8v8"/></svg><span>Portfolio</span></a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="htxt">
+    <div class="hi">Hi, I’m</div>
+    <h1>João <span>Mateus</span></h1>
+    <div class="role" id="role" aria-live="polite"></div>
+    <p class="lead">Industrial engineer turned operations builder. I take messy, manual processes and turn them into documented, measurable and automated systems, from a wind-blade factory floor to a luggage-logistics startup running across Europe.</p>
+    <div class="ctas">
+      <a class="btn pri" data-link="notion" target="_blank" rel="noopener">Open my full portfolio <span aria-hidden="true">→</span></a>
+      <a class="btn" data-link="linkedin" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
+    <div class="pills"><span class="pill">MSc Industrial Engineering & Management · Univ. Aveiro</span><span class="pill">Aveiro, Portugal</span><span class="pill">PT · EN · ES · FR</span></div>
+  </div>
+  <div class="photo"><div class="glow"></div><div class="ring"></div><img src="me.jpg" alt="Portrait of João Mateus" width="720" height="720"></div>
+</div></header>
+
+<section class="stats" aria-label="Highlights">
+  <div class="st"><b data-n="5">5</b><small>European cities run daily at LUGGit</small></div>
+  <div class="st"><b data-n="-80" data-s="%">−80%</b><small>prep time on a Siemens Gamesa line</small></div>
+  <div class="st"><b data-n="14">14</b><small>Lean actions shipped on the shop floor</small></div>
+  <div class="st"><b>1st</b><small>IEEE UA ThinkTank competition</small></div>
+</section>
+
+<section class="band" id="work"><div class="wrap">
+  <div class="head"><div><h2>Systems I built, with results you can see</h2><p class="lead">Two chapters: a factory where every second on the line counts, and a startup where every bag has to arrive on time. Pick one, then open any project.</p></div></div>
+  <div class="tabs" role="tablist" id="cotabs"></div>
+  <div class="case" id="case"></div>
+</div></section>
+
+<section class="band" id="path"><div class="wrap">
+  <h2>The route so far</h2>
+  <p class="lead">Five stops, one thread: walk the floor, measure it, then fix the system. Tap a stop.</p>
+  <div class="route" role="tablist" id="route"></div>
+  <div class="det"><p id="pdet"></p><div class="ctl"><button id="pv" aria-label="Previous stop">‹</button><button id="nx" aria-label="Next stop">›</button></div></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+  <h2>Toolkit</h2>
+  <div class="two">
+    <div class="panel"><div class="tabs" role="tablist" id="sktabs" style="margin-top:0"></div><div class="chips" id="chips"></div><div class="where" id="where"></div></div>
+    <div class="panel"><h3 style="margin-bottom:20px">Languages</h3><div id="langs"></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="beyond"><div class="wrap">
+  <h2>Beyond the job</h2>
+  <p class="lead">Competitions, student leadership and volunteering: the places where I practised organising people and solving problems under pressure.</p>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band close"><div class="wrap">
+  <div><h2>Want the full story?</h2><p class="lead">The Notion portfolio has every case study in depth, with interactive demos, process maps and the Siemens thesis. LinkedIn is the quickest way to reach me.</p></div>
+  <div class="links">
+    <a class="lk" data-link="notion" target="_blank" rel="noopener"><div><b>Career portfolio</b><span>Everything in one place, on Notion</span></div><i class="ar">→</i></a>
+    <a class="lk" data-link="luggit" target="_blank" rel="noopener"><div><b>LUGGit case study</b><span>Operations Coordinator · 2024 – 2026</span></div><i class="ar">→</i></a>
+    <a class="lk" data-link="siemens" target="_blank" rel="noopener"><div><b>Siemens Gamesa case study</b><span>Kaizen / Lean & BI · 2023 – 2024</span></div><i class="ar">→</i></a>
+    <a class="lk" data-link="linkedin" target="_blank" rel="noopener"><div><b>LinkedIn</b><span>linkedin.com/in/joaosmateus01</span></div><i class="ar">→</i></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 João Mateus · Aveiro, Portugal</span><span>Figures shown are from public posts or my own work; no company financials.</span></div></footer>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="md"><button class="x" id="mx" aria-label="Close">×</button><div class="tag" id="mtag"></div><h3 id="mt"></h3><ul id="mb"></ul><a class="btn more" id="mlink" target="_blank" rel="noopener">Read the full case study →</a></div></div>
+
+<script>
+{
+/* ---- Links: after publishing the Notion portfolio to the web, paste the public notion.site URLs here ---- */
+const LINKS={
+  linkedin:"https://www.linkedin.com/in/joaosmateus01/",
+  notion:"https://www.notion.so/37a2d491f65580e99f17e3eeef57b2d9",
+  luggit:"https://www.notion.so/37a2d491f6558019b66ec3568f21984b",
+  siemens:"https://www.notion.so/37c2d491f65580a69e94e265bb38720f"
+};
+document.querySelectorAll('[data-link]').forEach(a=>{a.href=LINKS[a.dataset.link]});
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* typed role */
+const roles=["Operations Coordinator","Process Improvement Engineer","Automation & AI builder","Lean & Kaizen practitioner"];
+const R=document.getElementById('role');
+if(reduce){R.textContent=roles[0]}else{
+  let ri=0,ci=0,del=false;
+  const type=()=>{const w=roles[ri];if(!del){ci++;if(ci>w.length){del=true;setTimeout(type,1500);return}}else{ci--;if(ci===0){del=false;ri=(ri+1)%roles.length}}
+    R.innerHTML=w.slice(0,ci)+'<span class="cur"></span>';setTimeout(type,del?32:62)};
+  type();
+}
+
+/* count-up stats */
+const cnt=el=>{const n=+el.dataset.n,s=el.dataset.s||'',t0=performance.now(),d=1100;
+  const f=t=>{const k=Math.min(1,(t-t0)/d),v=Math.round(n*(1-(1-k)**3));el.textContent=(v<0?'−':'')+Math.abs(v)+s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+if(!reduce){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){cnt(e.target);io.unobserve(e.target)}}));document.querySelectorAll('[data-n]').forEach(b=>io.observe(b))}
+
+/* work */
+const CO=[
+ {id:"luggit",name:"LUGGit",sub:"Operations Coordinator · 2024 – 2026",c:"#F2542D",
+  h:"Running daily luggage logistics in 5 cities",
+  p:"I coordinated day-to-day operations for a luggage storage and transfer startup, and built the tools, procedures and training that let the team grow without the chaos.",
+  bars:[["Agent time per booking change, as-is → to-be (est.)","295 → 93 s",100,31.5],["Resolution-time cases flagged, global → per category","112 → 52",100,46.4]],
+  pj:[
+   ["Daily Sheet automation suite","Google Apps Script tools behind the daily operations sheet.","Apps Script",["One-click actions that prepare each day of operations from the bookings.","Checks that flag missing or inconsistent information before the team goes out.","Clean, shareable outputs for drivers and keepers."]],
+   ["Routing engine","Pick-ups and deliveries grouped by zone and time window.","Fewer manual decisions",["Turns the day's services into proposed routes per driver.","Respects time windows and zones instead of relying on memory.","Pairs with a live dispatch view for changes during the day."]],
+   ["Outlier analysis","Z-score study of 5,000+ support interactions.","112 → 52 flagged",["Answer and resolution times checked for outliers (|z| > 3), globally and by channel or category.","Per-category detection cut flagged cases from 112 to 52, so the team looked only at real exceptions.","65% of outliers fell in June and July, and 40.7% of answer-time outliers between 08:00 and 11:00."]],
+   ["Process redesign","Time and motion study of how booking changes are handled.","−68% time (est.)",["Measured agent time per change in the as-is flow: 295 s.","To-be design with a central dashboard and payment automation: about 93 s per case.","Part of a wider study cataloguing 300+ sub-processes by frequency, duration, risk and impact to prioritise automation."]],
+   ["LUGGit Academy","8-week onboarding with standards and a video library.","8 weeks",["Week-by-week onboarding path for new operations staff.","Standard operating procedures written for every recurring task.","Short video tutorials plus a support simulator that trains agents on standard customer questions."]],
+   ["AI assistants","Assistants built for everyday support and ops questions.","Claude · Gemini Gems",["Assistants grounded in the team's own procedures.","Faster first answers for agents on shift.","Part of the HU Learning ‘Vibe Coding and AI for Product and Automation’ work."]]
+  ]},
+ {id:"siemens",name:"Siemens Gamesa",sub:"Kaizen / Lean & BI · MSc thesis · 2023 – 2024",c:"#00B3B0",
+  h:"14 Lean actions on a wind-blade factory floor",
+  p:"My master’s thesis at Siemens Gamesa Renewable Energy Blades: Lean tools and Business Intelligence applied to the pre-fabrication areas of blade production.",
+  bars:[["Fiberglass prep · suction side (22 rolls)","550 → 110 s",100,20],["Fiberglass prep · pressure side (18 rolls)","450 → 90 s",82,16.4],["5S audit score","29% → 70%",29,70]],
+  pj:[
+   ["Fiberglass preparation","Standard work and layout for the roll prep.","−80% time",["Suction side: 550 s → 110 s for 22 rolls.","Pressure side: 450 s → 90 s for 18 rolls.","Achieved with standard work and a better point-of-use layout."]],
+   ["5S programme","Audits, sorting, labelling and routines.","29% → 70%",["Baseline audit, then sort, set in order, shine.","Standards and audit routines so the gains stay.","5S score rose from 29% to 70%."]],
+   ["Visual production boards","Boards for 4 production areas with cycle-time plans.","PDCA",["Green: on time. Red: late vs plan. Black: late vs cycle time but still on plan.","A PDCA action plan on every board.","Turned delays into daily, visible conversations."]],
+   ["Kanban carts","Material carts sized and coded for the flow.","107 carts",["48 for Main Caps, 28 for Rear Caps and 31 in reserve.","Each cart linked to its SAP code."]],
+   ["Power BI · ovalization","Analysis of blade root ovalization across stages.","17 mm max",["5 blades measured across 6 production stages.","Maximum variation found: 17 mm.","Dashboard to see where the shape changes most."]],
+   ["Zonings & standard work","Clear zones and work standards in the pre-fab areas.","Floor layout",["Marked zones for materials, work and walkways.","Standard work documents for repeatable tasks."]]
+  ]}
+];
+const tabs=document.getElementById('cotabs'),cs=document.getElementById('case');
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
+let coI=0;
+const showCo=i=>{coI=i;const c=CO[i];
+  [...tabs.children].forEach((b,k)=>b.setAttribute('aria-selected',k===i));
+  cs.style.setProperty('--c',c.c);
+  cs.innerHTML=`<div class="panel"><div class="co"><span class="dot" style="background:${c.c}"></span><small>${esc(c.name)} · ${esc(c.sub)}</small></div>
+   <h3>${esc(c.h)}</h3><p>${esc(c.p)}</p>
+   <div class="ba">${c.bars.map(b=>`<div class="r"><small><span>${esc(b[0])}</span><b>${esc(b[1])}</b></small><div class="trk"><i style="width:${b[2]}%"></i><u data-w="${b[3]}" style="width:0"></u></div></div>`).join('')}</div>
+   <a class="btn" href="${LINKS[c.id]}" target="_blank" rel="noopener">Full case study on Notion →</a></div>
+   <div class="grid">${c.pj.map((p,k)=>`<button class="pj" data-k="${k}"><b>${esc(p[0])}</b><span>${esc(p[1])}</span><em>${esc(p[2])}</em></button>`).join('')}</div>`;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>cs.querySelectorAll('u[data-w]').forEach(u=>u.style.width=u.dataset.w+'%')));
+};
+CO.forEach((c,i)=>{const b=document.createElement('button');b.className='tab';b.role='tab';b.textContent=c.name;b.onclick=()=>showCo(i);tabs.appendChild(b)});
+showCo(0);
+
+/* modal */
+const ov=document.getElementById('ov');let last=null;
+const open=k=>{const c=CO[coI],p=c.pj[k];last=document.activeElement;
+  document.getElementById('mtag').innerHTML=`<span style="color:${c.c}">${esc(c.name)}</span> · ${esc(p[2])}`;
+  document.getElementById('mt').textContent=p[0];
+  document.getElementById('mb').innerHTML=p[3].map(x=>`<li>${esc(x)}</li>`).join('');
+  document.getElementById('mlink').href=LINKS[c.id];
+  ov.classList.add('on');document.getElementById('mx').focus()};
+const shut=()=>{ov.classList.remove('on');last&&last.focus()};
+cs.addEventListener('click',e=>{const b=e.target.closest('.pj');if(b)open(+b.dataset.k)});
+document.getElementById('mx').onclick=shut;
+ov.addEventListener('click',e=>{if(e.target===ov)shut()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('on'))shut()});
+
+/* career route */
+const N=[
+ ["2020 – 24","Universidade de Aveiro","MSc · Industrial Eng. & Management","<b>MSc with a final grade of 17/20.</b> IEEE UA Student Branch in event logistics, then communication & image. 2nd place at the EBEC Challenge Aveiro."],
+ ["2022","Automotive Compounding Industry","Process engineering · summer","<b>Shop-floor immersion.</b> Observed production flows and helped capture cycle data and KPIs to find bottlenecks, with exposure to logistics, quality and R&D extrusion tests."],
+ ["2023","COFICAB Portugal","Logistics · summer","<b>Warehouse logistics.</b> Visual support documents for material handling, plus naming conventions and barcode tags on storage racks."],
+ ["2023 – 24","Siemens Gamesa Blades","Kaizen / Lean & BI · thesis","<b>14 Lean actions</b> in the pre-fab areas: visual production boards, zonings, standard work, 5S (29% → 70%) and Power BI analysis of blade ovalization. Fiberglass prep time −80%."],
+ ["2024 – 26","LUGGit","Operations Coordinator","<b>Ran daily operations in 5 cities</b> and built the systems behind them: a Daily Sheet automation suite, a routing engine, an 8-week onboarding academy and AI assistants."]
+];
+const route=document.getElementById('route'),pdet=document.getElementById('pdet');let ni=0,tm;
+N.forEach((n,i)=>{const b=document.createElement('button');b.className='stop';b.role='tab';
+  b.innerHTML=`<span class="pin">${i+1}</span><small>${n[0]}</small><b>${n[1]}</b><i>${n[2]}</i>`;b.onclick=()=>{go(i,true)};route.appendChild(b)});
+const go=(i,user)=>{ni=(i+N.length)%N.length;[...route.children].forEach((b,k)=>b.setAttribute('aria-selected',k===ni));pdet.innerHTML=N[ni][3];
+  clearTimeout(tm);if(!reduce&&!user)tm=setTimeout(()=>go(ni+1),6500)};
+document.getElementById('pv').onclick=()=>go(ni-1,true);
+document.getElementById('nx').onclick=()=>go(ni+1,true);
+go(N.length-1);
+
+/* skills */
+const S=[
+ ["Lean & ops",["PDCA","5S","Kanban","Standard work","Visual management","Gemba walk","Spaghetti diagrams","8D","Process mapping","Time & motion studies","SOP writing"],"Siemens Gamesa · LUGGit · COFICAB"],
+ ["Automation & AI",["Google Apps Script","JavaScript","Front-end coding","Process automation","Claude","ChatGPT","Gemini Gems","NotebookLM","Vibe coding"],"LUGGit · HU Learning certification"],
+ ["Data & BI",["Excel","Power Query","Power BI","Looker Studio","Google Sheets","KPI design","Outlier analysis (Z-score)","Pareto analysis"],"Siemens Gamesa · LUGGit · Power BI course"],
+ ["Comms & design",["Video editing","Scriptwriting","Canva","Social media content","Visual identity","PowerPoint","Training design"],"IEEE UA Student Branch · LUGGit Academy"],
+ ["Tools",["Google Workspace","Microsoft Office","SAP","Power Apps","ClickUp","Slack","Firebase","Crisp"],"Day-to-day stack across roles"]
+];
+const skt=document.getElementById('sktabs'),chips=document.getElementById('chips'),where=document.getElementById('where');
+const showS=i=>{[...skt.children].forEach((b,k)=>b.setAttribute('aria-selected',k===i));
+  chips.innerHTML=S[i][1].map((c,k)=>`<span class="chip" style="animation-delay:${k*40}ms">${esc(c)}</span>`).join('');where.textContent='Used at: '+S[i][2]};
+S.forEach((s,i)=>{const b=document.createElement('button');b.className='tab';b.role='tab';b.textContent=s[0];b.onclick=()=>showS(i);skt.appendChild(b)});
+showS(0);
+const L=[["Portuguese","Native",100],["English","Full professional · Cambridge C1",90],["Spanish","Professional working · B1 course",70],["French","Elementary",30]];
+document.getElementById('langs').innerHTML=L.map(l=>`<div class="lang"><div>${l[0]}<span>${l[1]}</span></div><div class="trk"><u style="width:${l[2]}%;--c:linear-gradient(90deg,#F2542D,#E6336B)"></u></div></div>`).join('');
+
+/* beyond */
+const C=[
+ ["1st","IEEE UA · 2025","ThinkTank entrepreneurship competition","First place in the first edition of the competition."],
+ ["2nd","BEST Aveiro · 2023","EBEC Challenge Aveiro","A 24-hour industrial case study for Faurecia and Somengil."],
+ ["2 editions","IEEE UA Student Branch · 2023 – 24","Microrato, two editions","Ran logistics for Microrato 2023, then owned the visual identity and promo videos for Microrato 2024."],
+ ["5 days","Portuguese Red Cross · Erasmus+ · 2026","Go Viral! Ideathon final, Thessaloniki","Represented Portugal, building a campaign on engaging young people in local decision-making."],
+ ["Event ops","May 2026","SIM Conference 2026","Supported event operations and logistics, and caught the talks and startup pitches in between."],
+ ["2 h / week","Weekly · since Jun 2026","Refood Aveiro","Collecting and redistributing surplus food to families in need, and helping run the local centre."]
+];
+document.getElementById('cards').innerHTML=C.map(c=>`<div class="cd"><span class="k">${c[0]}</span><small>${c[1]}</small><b>${c[2]}</b><p>${c[3]}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
