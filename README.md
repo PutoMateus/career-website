@@ -54,5 +54,4 @@ Os textos estão em listas no fim do `index.html`: `LV` (níveis e painel de par
 
 - Modo claro e escuro (botão no topo ou tecla `T`), que lembra a escolha.
 - Pesquisa rápida com `/` ou `Ctrl/⌘ + K`.
-- Dois mini-jogos: *Dispatch rush* (teclas 1, 2, 3) e *Kaizen race*.
-- Passaporte com 8 carimbos que o visitante ganha ao explorar o site.
+- Passaporte com 6 carimbos que o visitante ganha ao explorar o site.

@@ -6,7 +6,7 @@
 <title>João Mateus</title>
 <meta name="description" content="João Mateus, Operations Coordinator and industrial engineer. Lean, automation and AI, from a Siemens Gamesa wind-blade factory to luggage logistics across Europe.">
 <meta property="og:title" content="João Mateus · Operations, Lean & Automation">
-<meta property="og:description" content="Career departures board, a dispatch mini-game and the work behind it. CV, LinkedIn and full portfolio inside.">
+<meta property="og:description" content="Operations, Lean and automation: career levels, case files and results. CV, LinkedIn and full portfolio inside.">
 <meta property="og:image" content="https://joaomateus.vercel.app/og.jpg">
 <meta property="og:url" content="https://joaomateus.vercel.app">
 <meta property="og:type" content="website">
@@ -36,7 +36,7 @@ h3{font-size:21px;font-weight:750;line-height:1.2}
 .mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 .wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .band{padding-block:clamp(56px,8vw,112px)}
-.alt{background:var(--bg2)}
+.alt{background:var(--bg2);--sec:var(--bg2)}
 .lead{color:var(--soft);max-width:62ch;margin:14px 0 0;font-size:17px}
 .sh{display:flex;justify-content:space-between;align-items:end;gap:16px 32px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:12px;font-weight:650;font-size:15px;text-decoration:none;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .15s,border-color .2s,background .2s,box-shadow .2s;white-space:nowrap}
@@ -135,58 +135,6 @@ nav .wrap{display:flex;align-items:center;gap:14px;min-height:66px}
 .boss .mono{font-size:12px;color:var(--o);font-weight:700}
 @media(max-width:900px){.lvd{grid-template-columns:1fr 1fr}.lvd>div:first-child{grid-column:1/-1}}
 @media(max-width:760px){.map{grid-template-columns:1fr;gap:6px}.lv,.lv:nth-child(even){margin-top:0;flex-direction:row;text-align:left;gap:14px;padding:4px 0}.pin{width:56px;height:56px;border-radius:16px;font-size:21px;flex:none}.lv .tx{align-items:flex-start}.stars{display:none}.lvd{grid-template-columns:1fr}}
-/* games */
-.games{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;margin-top:36px}
-@media(max-width:960px){.games{grid-template-columns:1fr}}
-.gm{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:clamp(18px,2.4vw,26px);box-shadow:var(--sh);display:flex;flex-direction:column;gap:16px;position:relative;overflow:hidden}
-.gm .top{display:flex;justify-content:space-between;align-items:start;gap:12px;flex-wrap:wrap}
-.gm p{margin:6px 0 0;color:var(--soft);font-size:15px}
-.hud{display:flex;gap:8px;flex-wrap:wrap}
-.hud span{font:700 14px "JetBrains Mono",monospace;background:var(--bg2);border-radius:8px;padding:6px 10px;white-space:nowrap}
-.belt{position:relative;height:96px;border-radius:14px;background:repeating-linear-gradient(90deg,var(--bg2) 0 22px,color-mix(in srgb,var(--bg2) 60%,var(--line)) 22px 24px);border:1.5px solid var(--line);display:flex;align-items:center;gap:10px;padding:0 14px;overflow:hidden}
-.belt.run{animation:belt .6s linear infinite}
-@keyframes belt{to{background-position:24px 0}}
-.bag{flex:none;width:64px;height:66px;border-radius:12px;display:grid;place-items:center;color:#fff;font:800 13px "JetBrains Mono",monospace;position:relative;transition:transform .2s,opacity .2s;box-shadow:inset 0 -6px 0 rgba(0,0,0,.18)}
-.bag::before{content:"";position:absolute;top:-9px;left:50%;width:24px;height:11px;border:3px solid currentColor;border-bottom:0;border-radius:8px 8px 0 0;transform:translateX(-50%);color:inherit;opacity:.9}
-.bag.z0{background:var(--o);color:#fff}.bag.z1{background:var(--t)}.bag.z2{background:var(--b)}
-.bag:first-child{transform:scale(1.12);outline:3px solid var(--ink);outline-offset:3px}
-.bag:not(:first-child){opacity:.75;transform:scale(.88)}
-.bag span{color:#fff}
-.vans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.van{border:2px solid var(--line);background:var(--bg);border-radius:16px;padding:12px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;transition:transform .12s,border-color .2s,opacity .2s;min-height:118px}
-.van:hover:not(:disabled){transform:translateY(-2px)}
-.van:active:not(:disabled){transform:scale(.97)}
-.van:disabled{opacity:.45;cursor:not-allowed}
-.van svg{width:58px;height:34px}
-.van b{font-size:15px}
-.van small{font:600 12px "JetBrains Mono",monospace;color:var(--mute)}
-.van.z0{border-color:color-mix(in srgb,var(--o) 55%,var(--line))}.van.z0 svg{color:var(--o)}
-.van.z1{border-color:color-mix(in srgb,var(--t) 55%,var(--line))}.van.z1 svg{color:var(--t)}
-.van.z2{border-color:color-mix(in srgb,var(--b) 55%,var(--line))}.van.z2 svg{color:var(--b)}
-.cap{display:flex;gap:3px}.cap i{width:9px;height:9px;border-radius:3px;background:var(--line)}.cap i.on{background:var(--ink)}
-.van.away svg{animation:drive 1.2s ease-in-out}
-@keyframes drive{40%{transform:translateX(30px);opacity:0}41%{transform:translateX(-30px)}100%{transform:none;opacity:1}}
-.shake{animation:shake .3s}
-@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
-.ov2{position:absolute;inset:0;background:color-mix(in srgb,var(--card) 92%,transparent);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;padding:24px;z-index:3;backdrop-filter:blur(2px)}
-.ov2[hidden]{display:none}
-.ov2 h3{font-size:clamp(24px,3vw,32px)}
-.ov2 p{max-width:42ch}
-.pop{position:absolute;font:800 18px Archivo,Arial,sans-serif;pointer-events:none;animation:up .8s forwards;z-index:4}
-@keyframes up{to{transform:translateY(-40px);opacity:0}}
-.lane{display:grid;grid-template-columns:6.5em minmax(0,1fr) 5.2em;gap:10px;align-items:center}
-.lane b{font-size:14px}
-.cells{display:grid;gap:clamp(1px,.4vw,3px)}
-.cells i{height:26px;border-radius:4px;background:var(--bg2);border:1px solid var(--line);transition:background .1s}
-.cells i.on{background:var(--mute);border-color:var(--mute)}
-.lane.af .cells i.on{background:var(--t);border-color:var(--t)}
-.lane .tm{font:700 15px "JetBrains Mono",monospace;text-align:right;white-space:nowrap}
-.seg{display:inline-flex;background:var(--bg2);border-radius:12px;padding:4px;gap:4px}
-.seg button{border:0;background:none;padding:0 14px;min-height:38px;border-radius:9px;cursor:pointer;font-weight:600;font-size:14px;color:var(--soft)}
-.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
-.res{display:flex;align-items:center;gap:14px;flex-wrap:wrap;min-height:56px}
-.res .big{font:850 clamp(34px,4vw,46px)/1 Archivo,Arial,sans-serif;font-stretch:115%;color:var(--t)}
-.res small{color:var(--soft);font-size:15px;max-width:34ch}
 /* case files */
 .flt{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
 .flt button{min-height:40px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;font-size:14px;color:var(--soft)}
@@ -236,6 +184,9 @@ nav .wrap{display:flex;align-items:center;gap:14px;min-height:66px}
 .toast i{width:28px;height:28px;border-radius:50%;background:var(--o);display:grid;place-items:center;font-style:normal;color:#fff;flex:none}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:90;width:100%;height:100%}
 /* inventory */
+.seg{display:inline-flex;background:var(--bg2);border-radius:12px;padding:4px;gap:4px}
+.seg button{border:0;background:none;padding:0 14px;min-height:38px;border-radius:9px;cursor:pointer;font-weight:600;font-size:14px;color:var(--soft)}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
 .inv{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:20px;margin-top:36px}
 @media(max-width:900px){.inv{grid-template-columns:1fr}}
 .panel{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:clamp(18px,2.4vw,26px);box-shadow:var(--sh)}
@@ -274,8 +225,8 @@ nav .wrap{display:flex;align-items:center;gap:14px;min-height:66px}
 .route .code{font:850 clamp(36px,5vw,58px)/1 Archivo,Arial,sans-serif;font-stretch:118%;letter-spacing:-.02em}
 .route .ln{height:2px;background:repeating-linear-gradient(90deg,var(--line) 0 8px,transparent 8px 14px);position:relative}
 .route .ln svg{position:absolute;left:50%;top:50%;width:30px;height:30px;transform:translate(-50%,-50%);color:var(--o);background:var(--card);padding:2px}
-.stub{border-left:2px dashed var(--line);padding:clamp(22px,3vw,30px);display:flex;flex-direction:column;gap:10px;justify-content:center;background:var(--bg2);position:relative}
-.stub::before,.stub::after{content:"";position:absolute;left:-14px;width:26px;height:26px;border-radius:50%;background:var(--bg)}
+.stub{border-left:2px dashed var(--line);padding:clamp(22px,3vw,30px);display:flex;flex-direction:column;gap:10px;justify-content:center;background:color-mix(in srgb,var(--o) 6%,var(--card));position:relative}
+.stub::before,.stub::after{content:"";position:absolute;left:-14px;width:26px;height:26px;border-radius:50%;background:var(--sec,var(--bg))}
 .stub::before{top:-14px}.stub::after{bottom:-14px}
 .stub .btn{width:100%}
 .bar{height:46px;margin-top:8px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 7px,transparent 7px 9px,var(--ink) 9px 10px,transparent 10px 13px);opacity:.85;border-radius:2px}
@@ -296,12 +247,11 @@ footer a{color:var(--soft)}
  <symbol id="i-nt" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M9 8v8M9 8l6 8M15 8v8"/></g></symbol>
  <symbol id="i-plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></symbol>
  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"/></symbol>
- <symbol id="i-van" viewBox="0 0 64 36"><g fill="currentColor"><path d="M3 6a4 4 0 0 1 4-4h30a4 4 0 0 1 4 4v20H3z"/><path d="M41 10h10l8 9v7H41z" opacity=".75"/><circle cx="15" cy="29" r="5.5" stroke="var(--card)" stroke-width="2.5"/><circle cx="49" cy="29" r="5.5" stroke="var(--card)" stroke-width="2.5"/></g><rect x="45" y="13" width="7" height="6" rx="1" fill="var(--card)" opacity=".8"/></symbol>
 </svg>
 
 <nav aria-label="Main"><div class="wrap">
  <a class="logo" href="#top"><i>JM</i><b>João Mateus</b></a>
- <div class="menu"><a href="#levels">Levels</a><a href="#play">Play</a><a href="#files">Case files</a><a href="#inventory">Skills</a><a href="#achievements">Achievements</a></div>
+ <div class="menu"><a href="#levels">Levels</a><a href="#files">Case files</a><a href="#inventory">Skills</a><a href="#achievements">Achievements</a></div>
  <div class="tools">
   <button class="ib" id="palBtn" aria-label="Quick jump (press /)" title="Quick jump  ( / )"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
   <button class="ib" id="ppBtn" aria-label="Your passport" title="Your passport"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 16h6"/></svg><span class="n" id="ppN">0</span></button>
@@ -344,33 +294,13 @@ footer a{color:var(--soft)}
  <div class="lvd" id="lvd" aria-live="polite"></div>
 </div></section>
 
-<section class="band" id="play"><div class="wrap">
- <div class="sh"><div><h2>Play the job</h2><p class="lead">Two of my real problems, turned into 30-second games. Try them, then see how I actually solved them.</p></div></div>
- <div class="games">
-  <div class="gm" id="g1">
-   <div class="top"><div><h3>Dispatch rush</h3><p>Bags keep coming. Send each one to the van for its zone. Tap a van, or press 1, 2, 3.</p></div><div class="hud"><span id="gT">30.0s</span><span id="gS">0 pts</span><span id="gC">x1</span></div></div>
-   <div class="belt" id="belt" aria-live="polite"></div>
-   <div class="vans" id="vans"></div>
-   <div class="ov2" id="gOv"><h3 id="gH">Ready for the morning shift?</h3><p id="gP">Peak season in Lisbon. Bags for Baixa, Belém and the Airport. Vans leave when they hold 5 bags. Streaks multiply your score.</p><button class="btn pri" id="gGo">Start shift</button></div>
-  </div>
-  <div class="gm" id="g2">
-   <div class="top"><div><h3>Kaizen race</h3><p>Fiberglass prep at Siemens Gamesa, before and after my Lean changes. Played at 100× speed.</p></div>
-    <div class="seg" role="group" aria-label="Blade side"><button aria-pressed="true" data-s="0">Suction side</button><button aria-pressed="false" data-s="1">Pressure side</button></div></div>
-   <div class="lane"><b>Before</b><div class="cells" id="cB"></div><span class="tm" id="tB">0 s</span></div>
-   <div class="lane af"><b>After</b><div class="cells" id="cA"></div><span class="tm" id="tA">0 s</span></div>
-   <div class="res" id="kRes"><small>Each square is one fiberglass roll. Same work, less walking, searching and waiting.</small></div>
-   <div><button class="btn pri" id="kGo">Run the race</button></div>
-  </div>
- </div>
-</div></section>
-
-<section class="band alt" id="files"><div class="wrap">
+<section class="band" id="files"><div class="wrap">
  <div class="sh"><div><h2>Case files</h2><p class="lead">The systems behind the numbers. Filter by chapter or by what it is, then open a file.</p></div><a class="btn" data-link="notion" target="_blank" rel="noopener"><svg><use href="#i-nt"/></svg>Full write-ups on Notion</a></div>
  <div class="flt" id="flt" role="group" aria-label="Filter case files"></div>
  <div class="files" id="fl"></div>
 </div></section>
 
-<section class="band" id="inventory"><div class="wrap">
+<section class="band alt" id="inventory"><div class="wrap">
  <h2>Inventory</h2>
  <p class="lead">What I carry into every job, and where I picked it up.</p>
  <div class="inv">
@@ -379,14 +309,14 @@ footer a{color:var(--soft)}
  </div>
 </div></section>
 
-<section class="band alt" id="achievements"><div class="wrap">
+<section class="band" id="achievements"><div class="wrap">
  <h2>Achievements unlocked</h2>
  <p class="lead">Competitions, student leadership and volunteering: where I practised organising people under pressure.</p>
  <div class="ach" id="ach"></div>
  <div class="quests"><span class="lab">Side quests</span><span class="chip">Vibe Coding & AI for Product and Automation · HU Learning · 2025</span><span class="chip">Power BI Desktop · GALILEU · 2023</span><span class="chip">9th Lean Conference · 2023</span><span class="chip">Spanish B1 · Univ. Aveiro · 2023</span><span class="chip">English C1 · Cambridge · 2019</span></div>
 </div></section>
 
-<section class="band" id="board"><div class="wrap">
+<section class="band alt" id="board"><div class="wrap">
  <h2>Your boarding pass</h2>
  <p class="lead">You made it to the gate. The CV and LinkedIn are the fastest way to know me; the portfolio has every case in depth.</p>
  <div class="bp">
@@ -396,7 +326,7 @@ footer a{color:var(--soft)}
    <div class="fld"><small>Passenger</small><b>You</b></div>
    <div class="fld"><small>Gate</small><b>CV · LinkedIn</b></div>
    <div class="fld"><small>Boarding</small><b id="bpT">Now</b></div>
-   <div class="fld"><small>Stamps</small><b id="bpS">0 / 8</b></div>
+   <div class="fld"><small>Stamps</small><b id="bpS">0 / 6</b></div>
    <div class="fld"><small>Seat</small><b>Front row</b></div>
    <div class="fld"><small>Baggage</small><b>Handled</b></div>
   </div>
@@ -412,8 +342,8 @@ footer a{color:var(--soft)}
 <footer><div class="wrap"><span>© 2026 João Mateus · Aveiro, Portugal · Designed and built from scratch</span><span><span class="kh">Press <span class="kbd">/</span> to jump · <span class="kbd">T</span> for light or dark · </span><a href="#" id="ppLink">Open your passport</a></span></div></footer>
 
 <div class="scrim" id="mS" role="dialog" aria-modal="true" aria-labelledby="mT"><div class="md"><button class="x" data-close aria-label="Close">×</button><div id="mTag"></div><h3 id="mT"></h3><ul id="mB"></ul><a class="btn" id="mL" target="_blank" rel="noopener">Full case study on Notion</a></div></div>
-<div class="scrim" id="pS" role="dialog" aria-modal="true" aria-label="Quick jump"><div class="md pal"><input id="pI" placeholder="Jump to… (sections, links, games)" autocomplete="off" aria-label="Search actions"><ul id="pL" role="listbox"></ul></div></div>
-<aside class="pp" id="pp" aria-label="Your passport" aria-hidden="true"><div class="pph"><button class="x" id="ppX" aria-label="Close passport">×</button><h3>Your passport</h3><p id="ppTx">Explore the site to collect all 8 stamps.</p><div class="meter"><i id="ppM"></i></div></div><div class="stamps" id="stamps"></div></aside>
+<div class="scrim" id="pS" role="dialog" aria-modal="true" aria-label="Quick jump"><div class="md pal"><input id="pI" placeholder="Jump to… (CV, LinkedIn, sections)" autocomplete="off" aria-label="Search actions"><ul id="pL" role="listbox"></ul></div></div>
+<aside class="pp" id="pp" aria-label="Your passport" aria-hidden="true"><div class="pph"><button class="x" id="ppX" aria-label="Close passport">×</button><h3>Your passport</h3><p id="ppTx">Explore the site to collect all 6 stamps.</p><div class="meter"><i id="ppM"></i></div></div><div class="stamps" id="stamps"></div></aside>
 <div class="toast" id="toast" role="status"><i>✓</i><span id="toastT"></span></div>
 <canvas id="fx" aria-hidden="true"></canvas>
 
@@ -437,23 +367,21 @@ $$('[data-link]').forEach(a=>{a.href=LINKS[a.dataset.link]});
 const STAMPS=[
  ["in","Checked in","Landed on the site","var(--o)"],
  ["lvl","Map reader","Opened a career level","var(--t)"],
- ["dsp","Dispatcher","Finished a dispatch shift","var(--o)"],
- ["kz","Kaizen","Ran the Kaizen race","var(--t)"],
  ["case","Case closed","Opened a case file","var(--b)"],
  ["th","Night shift","Switched light or dark","var(--b)"],
  ["jump","Shortcut pro","Used quick jump","var(--t)"],
  ["gate","At the gate","Opened the CV, LinkedIn or portfolio","var(--o)"]
 ];
-let got=new Set(store.get('jm-stamps',[]));
+const NS=STAMPS.length;let got=new Set(store.get('jm-stamps',[]).filter(k=>STAMPS.some(s=>s[0]===k)));
 const toastEl=$('#toast');let tt;
 const toast=m=>{$('#toastT').textContent=m;toastEl.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toastEl.classList.remove('on'),2600)};
 const renderPP=()=>{
  $('#stamps').innerHTML=STAMPS.map(s=>`<div class="stp ${got.has(s[0])?'got':''}" style="--c:${s[3]}"><div class="ring">${got.has(s[0])?esc(s[1]).toUpperCase():'?'}</div><b>${esc(s[1])}</b><small>${esc(s[2])}</small></div>`).join('');
- const n=got.size;$('#ppN').textContent=n;$('#bpS').textContent=n+' / 8';$('#ppM').style.width=(n/8*100)+'%';
- $('#ppTx').textContent=n===8?'Passport complete. You have seen it all. Time to say hi on LinkedIn.':`${n} of 8 stamps. Explore the site to collect the rest.`;
+ const n=got.size;$('#ppN').textContent=n;$('#bpS').textContent=n+' / '+NS;$('#ppM').style.width=(n/NS*100)+'%';
+ $('#ppTx').textContent=n===NS?'Passport complete. You have seen it all. Time to say hi on LinkedIn.':`${n} of ${NS} stamps. Explore the site to collect the rest.`;
 };
 const stamp=k=>{if(got.has(k))return;got.add(k);store.set('jm-stamps',[...got]);renderPP();const s=STAMPS.find(x=>x[0]===k);
- if(got.size===8){toast('Passport complete! All 8 stamps collected');confetti()}else if(k!=='in')toast('Stamp collected: '+s[1]+'  ·  '+got.size+'/8')};
+ if(got.size===NS){toast('Passport complete! All '+NS+' stamps collected');confetti()}else if(k!=='in')toast('Stamp collected: '+s[1]+'  ·  '+got.size+'/'+NS)};
 renderPP();stamp('in');
 const pp=$('#pp');
 const openPP=()=>{pp.classList.add('on');pp.setAttribute('aria-hidden','false');$('#ppX').focus()};
@@ -527,49 +455,6 @@ showLv(4,false);
 const cnt=el=>{const n=+el.dataset.n,s=el.dataset.s||'',t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1100),v=Math.round(n*(1-(1-k)**3));el.textContent=(v<0?'−':'')+Math.abs(v)+s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
 if(!RM){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){cnt(e.target);io.unobserve(e.target)}}));$$('[data-n]').forEach(b=>io.observe(b))}
 
-/* ---------- game 1: dispatch rush ---------- */
-const Z=[["Baixa","A"],["Belém","B"],["Airport","C"]],CAP=5,DUR=30;
-const belt=$('#belt'),vansEl=$('#vans'),g1=$('#g1');
-vansEl.innerHTML=Z.map((z,i)=>`<button class="van z${i}" data-z="${i}" aria-label="Van ${i+1}, ${z[0]}"><svg><use href="#i-van"/></svg><b>${z[0]}</b><small>key ${i+1}</small><span class="cap">${'<i></i>'.repeat(CAP)}</span></button>`).join('');
-let G={on:false};
-const rb=()=>({z:(Math.random()*3)|0,id:Math.random().toString(36).slice(2,5).toUpperCase()});
-const drawG=()=>{belt.innerHTML=G.q.map(b=>`<div class="bag z${b.z}"><span>${Z[b.z][1]}·${b.id}</span></div>`).join('');
- $$('.van').forEach((v,i)=>{v.disabled=!G.on||G.away[i];v.classList.toggle('away',G.away[i]);v.querySelectorAll('.cap i').forEach((c,k)=>c.classList.toggle('on',k<G.load[i]))});
- $('#gS').textContent=G.s+' pts';$('#gC').textContent='x'+G.mult()};
-const popAt=(el,txt,col)=>{const p=document.createElement('span');p.className='pop';p.textContent=txt;p.style.color=col;const r=el.getBoundingClientRect(),g=g1.getBoundingClientRect();p.style.left=(r.left-g.left+r.width/2-14)+'px';p.style.top=(r.top-g.top)+'px';g1.appendChild(p);setTimeout(()=>p.remove(),800)};
-const send=i=>{if(!G.on||G.away[i])return;const b=G.q[0],v=vansEl.children[i];
- if(b.z===i){G.streak++;const pts=10*G.mult();G.s+=pts;G.ok++;G.load[i]++;popAt(v,'+'+pts,'var(--t)');
-  if(G.load[i]>=CAP){G.away[i]=true;setTimeout(()=>{G.load[i]=0;G.away[i]=false;if(G.on)drawG()},1200)}}
- else{G.streak=0;G.s=Math.max(0,G.s-5);G.bad++;popAt(v,'−5','var(--o)');v.classList.remove('shake');void v.offsetWidth;v.classList.add('shake')}
- G.q.shift();G.q.push(rb());drawG()};
-G.mult=()=>Math.min(5,1+Math.floor((G.streak||0)/4));
-const endG=()=>{G.on=false;clearInterval(G.tk);belt.classList.remove('run');drawG();
- const rank=G.s<120?'Intern on day one':G.s<300?'Ops assistant':G.s<520?'Operations coordinator':'Human routing engine';
- const acc=G.ok+G.bad?Math.round(G.ok/(G.ok+G.bad)*100):0;
- $('#gH').textContent=`${G.s} pts · ${rank}`;
- $('#gP').textContent=`${G.ok} bags routed, ${acc}% accuracy. Now imagine a whole day of bookings across 5 cities. That is why I built a routing engine that groups pick-ups and deliveries by zone and time window in one click.`;
- $('#gGo').textContent='Play again';$('#gOv').hidden=false;stamp('dsp')};
-const startG=()=>{G=Object.assign(G,{on:true,s:0,ok:0,bad:0,streak:0,t:DUR,q:[rb(),rb(),rb(),rb(),rb()],load:[0,0,0],away:[false,false,false]});
- $('#gOv').hidden=true;belt.classList.add('run');drawG();const t0=performance.now();
- G.tk=setInterval(()=>{const left=Math.max(0,DUR-(performance.now()-t0)/1000);$('#gT').textContent=left.toFixed(1)+'s';if(left<=0)endG()},100);vansEl.children[0].focus()};
-G.q=[rb(),rb(),rb(),rb(),rb()];G.load=[0,0,0];G.away=[false,false,false];G.s=0;drawG();
-$('#gGo').onclick=startG;
-vansEl.addEventListener('click',e=>{const v=e.target.closest('.van');if(v)send(+v.dataset.z)});
-
-/* ---------- game 2: kaizen race ---------- */
-const KZ=[{n:22,b:550,a:110,l:"suction side"},{n:18,b:450,a:90,l:"pressure side"}];let kzi=0,kRun=false;
-const cB=$('#cB'),cA=$('#cA');
-const drawK=()=>{const k=KZ[kzi];[cB,cA].forEach(c=>{c.style.gridTemplateColumns=`repeat(${k.n},minmax(0,1fr))`;c.innerHTML='<i></i>'.repeat(k.n)});$('#tB').textContent='0 s';$('#tA').textContent='0 s';
- $('#kRes').innerHTML=`<small>Each square is one of the ${k.n} fiberglass rolls on the ${k.l}. Same work, less walking, searching and waiting.</small>`};
-drawK();
-$$('#g2 .seg button').forEach(b=>b.onclick=()=>{if(kRun)return;kzi=+b.dataset.s;$$('#g2 .seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawK()});
-$('#kGo').onclick=()=>{if(kRun)return;kRun=true;drawK();const k=KZ[kzi],sp=100,t0=performance.now();$('#kGo').disabled=true;
- const fill=(c,el,sec,real)=>{const done=Math.min(k.n,Math.floor(real/sec*k.n));[...c.children].forEach((x,j)=>x.classList.toggle('on',j<done));el.textContent=Math.min(sec,Math.round(real))+' s'};
- const f=t=>{const real=(t-t0)/1000*sp;fill(cB,$('#tB'),k.b,real);fill(cA,$('#tA'),k.a,real);
-  if(real<k.b&&!RM)requestAnimationFrame(f);else{fill(cB,$('#tB'),k.b,k.b);fill(cA,$('#tA'),k.a,k.a);kRun=false;$('#kGo').disabled=false;$('#kGo').textContent='Race again';
-   $('#kRes').innerHTML=`<span class="big">−${Math.round((1-k.a/k.b)*100)}%</span><small>${k.b-k.a} s saved every time the ${k.l} is prepared: standard work and materials at the point of use.</small>`;stamp('kz')}};
- requestAnimationFrame(f)};
-
 /* ---------- case files ---------- */
 const CF=[
  ["LUG","luggit","Automation","Daily Sheet automation suite","Google Apps Script tools behind the daily operations sheet.","Apps Script",["One-click actions that prepare each day of operations from the bookings.","Checks that flag missing or inconsistent information before the team heads out.","Clean, shareable outputs for drivers and keepers."]],
@@ -636,13 +521,13 @@ const go=id=>()=>$(id).scrollIntoView({behavior:RM?'auto':'smooth'});
 const open=k=>()=>{stamp('gate');window.open(LINKS[k],'_blank','noopener')};
 const ACT=[
  ["Open my CV","Google Drive",open('cv')],["Open LinkedIn","linkedin.com/in/joaosmateus01",open('linkedin')],["Open the full portfolio","Notion",open('notion')],
- ["Career levels","Section",go('#levels')],["Play Dispatch rush","Game",()=>{go('#play')();setTimeout(()=>$('#gGo').focus(),500)}],["Run the Kaizen race","Game",()=>{go('#g2')();setTimeout(()=>$('#kGo').click(),600)}],
+ ["Career levels","Section",go('#levels')],
  ["Case files","Section",go('#files')],["Inventory: skills & languages","Section",go('#inventory')],["Achievements","Section",go('#achievements')],["Boarding pass","Section",go('#board')],
  ["Switch light / dark","Theme",toggleTheme],["Open your passport","Stamps",openPP],["Reset passport stamps","Stamps",()=>{got=new Set();store.set('jm-stamps',[]);renderPP();stamp('in');toast('Passport reset')}]
 ];
 const pS=$('#pS'),pI=$('#pI'),pL=$('#pL');let sel=0,list=ACT;
 const drawP=()=>{const q=pI.value.toLowerCase().trim();list=ACT.filter(a=>(a[0]+' '+a[1]).toLowerCase().includes(q));sel=Math.min(sel,Math.max(0,list.length-1));
- pL.innerHTML=list.length?list.map((a,i)=>`<li><button class="${i===sel?'on':''}" data-i="${i}" role="option" aria-selected="${i===sel}"><span>${esc(a[0])}</span><small>${esc(a[1])}</small></button></li>`).join(''):'<li style="padding:14px;color:var(--mute)">Nothing here. Try "CV" or "game".</li>'};
+ pL.innerHTML=list.length?list.map((a,i)=>`<li><button class="${i===sel?'on':''}" data-i="${i}" role="option" aria-selected="${i===sel}"><span>${esc(a[0])}</span><small>${esc(a[1])}</small></button></li>`).join(''):'<li style="padding:14px;color:var(--mute)">Nothing here. Try "CV" or "skills".</li>'};
 const openPal=()=>{pS.classList.add('on');pI.value='';sel=0;drawP();setTimeout(()=>pI.focus(),20);stamp('jump')};
 const closePal=()=>pS.classList.remove('on');
 const run=i=>{const a=list[i];if(!a)return;closePal();a[2]()};
@@ -656,7 +541,6 @@ document.addEventListener('keydown',e=>{const tag=(e.target.tagName||'').toLower
  if(e.key==='Escape'){closePal();closeM();closePP();return}
  if(typing)return;
  if(e.key==='/'||((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k')){e.preventDefault();openPal();return}
- if(G.on&&['1','2','3'].includes(e.key)){e.preventDefault();send(+e.key-1);return}
  if(e.key.toLowerCase()==='t'&&!e.metaKey&&!e.ctrlKey&&!e.altKey)toggleTheme()});
 
 /* ---------- confetti ---------- */
