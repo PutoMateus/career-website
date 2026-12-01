@@ -706,6 +706,7 @@ const showLv=(i,user)=>{curLv=i;const l=LV[i];$$('.lv').forEach((b,k)=>b.setAttr
   <div><span class="lab">${esc(l.lock?tr('Will unlock'):l.now?tr('Skills in play'):tr('Skills unlocked'))}</span><div class="unl">${l.unl.map(x=>`<span class="chip">${esc(tr(x))}</span>`).join('')}</div></div>
   <div><div class="boss"><span class="mono">${esc(l.lock?tr('NEXT BOSS'):l.now?tr('CURRENT BOSS'):tr('BOSS DEFEATED'))}</span><b>${esc(tr(l.boss))}</b></div>${(l.lock||l.now)?`<a class="btn ink" style="margin-top:14px;width:100%" href="${LINKS.linkedin}" target="_blank" rel="noopener"><svg><use href="#i-li"/></svg>${esc(tr('Say hi'))}</a>`:((i===3||i===4)?`<a class="btn" style="margin-top:14px;width:100%" href="${i===3?LINKS.siemens:LINKS.luggit}" target="_blank" rel="noopener">${esc(tr('Read the case study'))}</a>`:'')}</div>${lvMedia(i)}`;
  lvd.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>stamp('gate')));
+ {const vv=lvd.querySelector('.lvm video');if(vv&&!RM){vv.muted=true;const pp=vv.play();if(pp)pp.catch(()=>{})}}
  if(user)stamp('lvl');if(innerWidth<=760){const b=map.querySelectorAll('.lv')[i];map.scrollTo({left:Math.max(0,b.offsetLeft-16),behavior:RM||!user?'auto':'smooth'})}};
 map.addEventListener('click',e=>{const b=e.target.closest('.lv');if(b)showLv(+b.dataset.i,true)});
 showLv(5,false);
